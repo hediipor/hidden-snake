@@ -1,0 +1,98 @@
+.game-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.95);
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.game-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.game-header {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.neon-text {
+    color: #00ff00;
+    text-shadow: 0 0 5px #00ff00, 0 0 10px #00ff00, 0 0 20px #00ff00;
+    margin: 0;
+    font-size: 2rem;
+}
+
+.neon-red {
+    color: #ff0000;
+    text-shadow: 0 0 5px #ff0000, 0 0 10px #ff0000, 0 0 20px #ff0000;
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.score {
+    color: #fff;
+    font-size: 1.5rem;
+}
+
+.neon-number {
+    color: #ff00ff;
+    text-shadow: 0 0 5px #ff00ff;
+}
+
+.canvas-wrapper {
+    position: relative;
+    border: 2px solid #00ff00;
+    box-shadow: 0 0 20px rgba(0, 255, 0, 0.3);
+    border-radius: 4px;
+}
+
+canvas {
+    display: block;
+    background-color: #050505;
+}
+
+.start-screen,
+.game-over-screen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.7);
+    color: #fff;
+    text-align: center;
+}
+
+.blink {
+    animation: blinker 1.5s linear infinite;
+    font-size: 1.2rem;
+    margin-top: 20px;
+}
+
+.controls {
+    margin-top: 40px;
+    font-size: 0.8rem;
+    color: #aaa;
+}
+
+@keyframes blinker {
+    50% {
+        opacity: 0;
+    }
+}

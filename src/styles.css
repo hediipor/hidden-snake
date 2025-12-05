@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&family=Inter:wght@400;600&display=swap');
+
+body {
+  @apply bg-nird-paper text-nird-text font-sans;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply font-comic font-bold;
+}

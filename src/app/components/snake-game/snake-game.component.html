@@ -1,0 +1,23 @@
+<div class="game-overlay">
+    <div class="game-container">
+        <div class="game-header">
+            <h2 class="neon-text">CYBER SNAKE</h2>
+            <div class="score">SCORE: <span class="neon-number">{{ score }}</span></div>
+        </div>
+
+        <div class="canvas-wrapper">
+            <canvas #gameCanvas width="600" height="600"></canvas>
+
+            <div class="start-screen" *ngIf="!gameStarted && !gameOver">
+                <p class="blink">PRESS ENTER TO START</p>
+                <p class="controls">ARROWS TO MOVE • ESC TO EXIT</p>
+            </div>
+
+            <div class="game-over-screen" *ngIf="gameOver">
+                <h3 class="neon-red">GAME OVER</h3>
+                <p>FINAL SCORE: {{ score }}</p>
+                <p class="blink">PRESS ENTER TO RESTART</p>
+            </div>
+        </div>
+    </div>
+</div>

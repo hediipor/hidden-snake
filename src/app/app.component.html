@@ -1,0 +1,23 @@
+<div class="min-h-screen bg-nird-paper font-sans text-nird-text">
+  <header class="p-4 bg-nird-green text-white shadow-md">
+    <nav class="container mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-comic font-bold">Nuit de l'Info 2025</h1>
+      <ul class="flex space-x-4">
+        <li><a href="#" class="hover:underline">Le Village</a></li>
+        <li><a href="#" class="hover:underline">La Résistance</a></li>
+        <li><a href="#" class="hover:underline">À Propos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <app-hero></app-hero>
+    <router-outlet></router-outlet>
+  </main>
+
+  <footer class="p-4 bg-nird-darkGreen text-white text-center mt-8">
+    <p>&copy; 2025 Le Village Numérique Résistant - NIRD</p>
+  </footer>
+
+  <app-snake-game *ngIf="isGameActive" (closeGame)="toggleGame(false)"></app-snake-game>
+</div>
